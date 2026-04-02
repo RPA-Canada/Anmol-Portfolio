@@ -11,6 +11,13 @@
   height: 100vh;
   box-sizing: border-box;
   will-change: transform;
+  position: relative;
+  z-index: 1;
+  background-color: var(--backgroundColor);
+}
+.work-section.pin-spacer,
+.pin-spacer .work-section {
+  z-index: 1 !important;
 }
 .work-container {
   margin: auto;

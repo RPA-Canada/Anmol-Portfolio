@@ -15,43 +15,25 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Automation Consultant</h4>
+                <h5>Tata Consultancy Services</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2018-2020</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Implemented automation projects for Bayer healthcare, improving operational efficiency by 30%. Gathered business requirements, documented BRD & Process Definition Documents, and created RPA workflows with UiPath and Power Automate.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
-              </div>
-              <h3>20XX</h3>
-            </div>
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
-            </p>
-          </div>
-          <div className="career-info-box">
-            <div className="career-info-in">
-              <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Senior Consultant</h4>
+                <h5>Speridian Technologies</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Driving digital transformation across enterprise and public-sector programs. Leading conversational AI solutions, agentic automation pilots, and the largest service management implementation in company history. Achieved $1M+ cost savings and recognized as Global Most Valuable Performer.
             </p>
           </div>
         </div>
